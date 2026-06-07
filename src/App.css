@@ -1,0 +1,268 @@
+.game {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem 2.5rem;
+  background: linear-gradient(160deg, #1a5c3a 0%, #0f3d26 100%);
+  color: #f0f4f0;
+  min-height: 100svh;
+  box-sizing: border-box;
+}
+
+.game-header {
+  margin-bottom: 2rem;
+}
+
+.game-header h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.subtitle {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  opacity: 0.75;
+}
+
+.bankroll {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.bankroll-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.7;
+}
+
+.bankroll-amount {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #fbbf24;
+}
+
+.current-bet {
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.25);
+  font-size: 0.9rem;
+}
+
+.table {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5rem;
+  max-width: 640px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.hand {
+  text-align: center;
+}
+
+.hand-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.hand-header h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.hand-value {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.25);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  min-height: 140px;
+}
+
+.card {
+  width: 90px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.result-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.result {
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.payout {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #86efac;
+}
+
+.payout-loss {
+  color: #fca5a5;
+}
+
+.result-win,
+.result-blackjack {
+  color: #86efac;
+}
+
+.result-lose {
+  color: #fca5a5;
+}
+
+.result-push {
+  color: #fde68a;
+}
+
+.error {
+  margin: 0;
+  color: #fca5a5;
+  font-size: 0.95rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.betting {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+  max-width: 360px;
+}
+
+.bet-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  width: 100%;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.85;
+}
+
+.bet-label input {
+  padding: 0.55rem 0.75rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #0f3d26;
+  background: #fff;
+}
+
+.bet-presets {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.bet-preset {
+  min-width: auto !important;
+  padding: 0.4rem 0.75rem !important;
+  font-size: 0.85rem !important;
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #fff !important;
+}
+
+.bet-preset:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.25) !important;
+}
+
+.broke-message {
+  margin: 0;
+  font-size: 1rem;
+  color: #fca5a5;
+}
+
+.controls button {
+  min-width: 110px;
+  padding: 0.65rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: #fff;
+  color: #0f3d26;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.controls button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.controls button:first-of-type:not(:only-child) {
+  background: #fbbf24;
+  color: #1c1917;
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 72px;
+  }
+
+  .game-header h1 {
+    font-size: 1.75rem;
+  }
+}
